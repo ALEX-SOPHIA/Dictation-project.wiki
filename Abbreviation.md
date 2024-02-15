@@ -1,4 +1,4 @@
-|Abbreviation|Explanation|Link|
+|Abbreviation|Explanation|Note|
 |:----------:|:----------: |-----|
 |HTML|**H**yper**T**ext **M**arkup **L**anguage|
 |\<p>\</p>| paragraph|
