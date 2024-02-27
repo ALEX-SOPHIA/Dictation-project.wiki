@@ -27,6 +27,9 @@ It is best to get into the habit of writing your folder and file names in lowerc
 |;|semicolon|
 |{}|curly braces|
 |,|commas|
+|``|backtick character (shift+ '><')|
+|()|parentheses|
+
 
 
 
